@@ -16,52 +16,52 @@ data = {
     'Remoto': [True, False, False, True, True, False, True, False, True, False, False, True, False, True, False, True, False, True, False, True, False, False, True, False, True, False, True, False, True, False, True, False, True, False, True, False, True, False, True, False, True, False, True, False, True, False, True, False, True, False]
 }
 df = pd.DataFrame(data)
-#print(df)
+print(df)
 print("-" * 50)
 
 print("1. Altos ingresos")
 
-#print(df[df['Salario_COP'] > 10000000])
+print(df[df['Salario_COP'] > 10000000])
 print("-" * 50)
 
 print("2. Sede principal")
 
-#print(df[df['Ciudad'] == "Medellín"])
+print(df[df['Ciudad'] == "Medellín"])
 print("-" * 50)
 
 print("3. Experiencia Senior")
 
-#print(df[df['Experiencia_Años'] > 15 ])
+print(df[df['Experiencia_Años'] > 15 ])
 print("-" * 50)
 
 print("4. Investigación remota")
 
-#print(df[(df['Nivel_Estudio'] == 'Doctorado') & (df['Remoto'] == True) ])
+print(df[(df['Nivel_Estudio'] == 'Doctorado') & (df['Remoto'] == True) ])
 print("-" * 50)
 
 print("5.Segmento joven")
 
-#print(df[(df['Edad'] > 25) & (df['Edad'] <= 30) ])
+print(df[(df['Edad'] > 25) & (df['Edad'] <= 30) ])
 print("-" * 50)
 
 print("6. Optimización en Bogotá")
 
-#print(df[(df['Ciudad'] == 'Bogotá') & (df['Salario_COP'] < 4000000) ])
+print(df[(df['Ciudad'] == 'Bogotá') & (df['Salario_COP'] < 4000000) ])
 print("-" * 50)
 
 print("7. Especialistas Valle")
 
-#print(df[(df['Ciudad'] == 'Cali') & (df['Nivel_Estudio'] == 'Especialización') ])
+print(df[(df['Ciudad'] == 'Cali') & (df['Nivel_Estudio'] == 'Especialización') ])
 print("-" * 50)
 
 print("8. Altos salarios junior")
 
-#print(df[(df['Experiencia_Años'] < 5) & (df['Salario_COP'] > 4000000) ])
+print(df[(df['Experiencia_Años'] < 5) & (df['Salario_COP'] > 4000000) ])
 print("-" * 50)
 
 print("9. Nivel técnico")
 
-#print(df[(df['Nivel_Estudio'] == 'Pregrado') | (df['Nivel_Estudio'] == 'Tecnología') ])
+print(df[(df['Nivel_Estudio'] == 'Pregrado') | (df['Nivel_Estudio'] == 'Tecnología') ])
 print("-" * 50)
 
 print("10. Presencialidad Santander")
