@@ -44,6 +44,41 @@ print("5. Región Caribe")
 print(df.loc[df['Ciudad'] == 'Barranquilla', 'Nivel_Estudio':'Remoto'])
 print("-" * 50)
 
+print("6. Presupuesto Itagüí")
+
+print(df.loc[df['Ciudad'] == 'Itagüí', ['Salario_COP']])
+print("-" * 50)
+
+print("7. Muestreo intercalado")
+
+print(df.loc[df.index % 2 == 0, ['Nombre','Nivel_Estudio']])
+print("-" * 50)
+
+print("8. Veterinaria")
+
+print(df.loc[df['Edad'] > 40 , ['Nombre','Remoto']])
+print("-" * 50)
+
+print("9. Cierre de listas")
+
+print(df.loc[df.index[-5:]])
+print("-" * 50)
+
+print("10. Precisión de años")
+
+print(df.loc[df['Experiencia_Años'] ==10 , ['Ciudad']])
+print("-" * 50)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
